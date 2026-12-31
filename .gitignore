@@ -1,0 +1,17 @@
+# сборка
+out/
+*.apk
+*.idsig
+*.dex
+*.class
+# ключи и пароли
+*.jks
+*.keystore
+*.p12
+.env
+# посторонние файлы
+lotus_code.zip
+.idea/
+.gradle/
+local.properties
+.DS_Store
